@@ -1,13 +1,36 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hant">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>語言學習 App</title>
-    <script type="module" crossorigin src="./assets/index-B60RXFrT.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BfnyegfB.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>語言學習 App</title>
+<meta name="claude:search" content="日文、英文、西班牙文的語言學習 App：單字、文法、聽力、閱讀、影片與分級小說，附四選一測驗、答錯待複習、重點標記、每日學習統計與進度備份。完成學習單元可累積點數，替 Q 版小動物寵物兌換服裝。左側導覽與卡片式列表，手機有底部分頁，類似背單字與 JLPT、CEFR 練習工具。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="app/styles.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div id="root">
+  <div class="boot">
+    <span class="brand-mark" aria-hidden="true">言</span>
+    <p>語言學習 App 載入中…</p>
+  </div>
+</div>
+<style>
+  .boot{min-height:100vh;display:grid;place-content:center;justify-items:center;gap:14px;color:var(--ink-2)}
+  .boot .brand-mark{width:56px;height:56px;font-size:28px;border-radius:16px}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script type="module" src="app/main.js"></script>
+<script>
+  setTimeout(() => {
+    if (!window.React && document.querySelector('.boot')) {
+      document.querySelector('.boot p').textContent = '介面程式庫載入失敗，請重新整理頁面再試一次。';
+    }
+  }, 15000);
+</script>
+</body>
 </html>
